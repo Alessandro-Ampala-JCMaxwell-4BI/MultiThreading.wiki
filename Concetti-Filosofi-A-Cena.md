@@ -18,7 +18,7 @@ I filosofi alternano i periodi in cui mangiano a quelli in cui pensano, in quest
 Il metodo wait() sospende il thread su cui viene invocato e rilascia il lock del metodo sinchronized in attesa di una notifica. Il thread quindi permetterà ad un altro thread di accedere al metodo sinchronized finchè non riceverà una notifica dai metodi notify() o notifyAll().
 Questo metodo deve essere invocato all'interno di un metodo o blocco sincronizzato.
 
-Esempio:
+Implementazione nell'esercizio:
 
     public synchronized void aspettaFORCHETTE() {
             try {
@@ -34,7 +34,7 @@ Il metodo notify() risveglia un thread precedentemente sospeso con il metodo wai
 Purtroppo non è possibile scegliere quale thread risvegliare poichè questa scelta avviene casualmente in modo automatico.
 Questo metodo deve essere invocato all'interno di un metodo o blocco sincronizzato.
 
-Esempio:
+Implementazione nell'esercizio:
 
     public synchronized void RisvegliaThread()
     {
@@ -46,7 +46,7 @@ Esempio:
 Il metodo notifyAll(), diversamente dal metodo notify(), risveglia TUTTI i threads in attesa. È bene tenere conto che si potrebbero risvegliare anche threads non utili ai nostri scopi.
 Questo metodo deve essere invocato all'interno di un metodo o blocco sincronizzato.
 
-Esempio:
+Implementazione nell'esercizio:
 
     public synchronized void posaFORCHETTE (int Sinistra) {
             int Destra = Sinistra + 1;
@@ -119,8 +119,8 @@ Possiamo notare come l'assegnazione di un indice numerico ad ogni elemento avven
 
 Il relativo controllo con lo switch è il seguente:
 
-    switch (STAfacendo){
-
+    switch (STAfacendo){ //STAfacendo è un elemento dichiarato in precedenza dell'enum Azione
+                //in base al suo contenuto si eseguirà il blocco di codice corrispondente
                 case PENSA:
                     
                     try { TimeUnit.MILLISECONDS.sleep(100); } catch (InterruptedException e) {}
