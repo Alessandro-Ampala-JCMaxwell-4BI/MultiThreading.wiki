@@ -97,6 +97,8 @@ Dopo aver dichiarato l'enum, possiamo controllare i valori corrispondenti con un
 
 Le enum andrebbero usate specialmente quando una variabile (specialmente in caso di paramentri di metodi) può avere solo un definito range di valori possibili, in modo da rendere il codice più leggibile ed evitare possibili errori nell'inserimento manuale dei valori in fase di scrittura.
 
+## Implementazione enum nell'esercizio
+
 Nel codice dei filosofi a cena l'implementazione di questo concetto è la seguente:
 
     public enum Azione {
@@ -167,4 +169,3 @@ Il relativo controllo con lo switch è il seguente:
                     return;
 
             }
-
