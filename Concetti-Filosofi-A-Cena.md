@@ -100,13 +100,11 @@ Le enum andrebbero usate specialmente quando una variabile (specialmente in caso
 Nel codice dei filosofi a cena l'implementazione di questo concetto è la seguente:
 
     public enum Azione {
-            // ognuna di queste dichiarazioni invoca il costruttore (che in questo caso assegna il valore passato come     argomento
-            // e' come se ognuno di queste COSTANTI fossero degli oggetti della classe enum...
-            PENSA                   (0),  // dopo tutto per questo che e' chiamato filosofo
-            vuolePRENDEREforchette  (1),  // questi filosofi mangiano solo se hanno due forchette in mano (sembrano mio figlio di 21 mesi...)
-            ASPETTAforchette        (2),  // se tutte e due le forchette non sono disponibili aspettano che qualcuno finisca di mangiare
-            MANGIA                  (3),  // dopo tutto e' un filosofo mangione
-            seNEandatoVIA           (4);  // una volta sazio e' ora di andare a farsi una pennichella dopo tutto quel pensare....
+            PENSA                   (0),
+            vuolePRENDEREforchette  (1),
+            ASPETTAforchette        (2),
+            MANGIA                  (3),
+            seNEandatoVIA           (4);
 
             private final int idx;      // per ogni COSTANTE c'e' una varibile "idx"
         
@@ -115,7 +113,9 @@ Nel codice dei filosofi a cena l'implementazione di questo concetto è la seguen
                 this.idx = idx;
             }
 
-ed il controllo con lo switch:
+Possiamo notare come l'assegnazione di un indice numerico ad ogni elemento avvenga tramite passaggio per paramentro, che invoca il costruttore il quale assegna il valore numerico del parametro alla variabile idx (definita come `final` cioè costante, la quale è possibile dichiarare senza assegnargli alcun valore ma una volta assegnatogliene uno non si potrà più cambiare).
+
+Il relativo controllo con lo switch è il seguente:
 
     switch (STAfacendo){
 
@@ -173,3 +173,4 @@ ed il controllo con lo switch:
                     return;
 
             }
+
