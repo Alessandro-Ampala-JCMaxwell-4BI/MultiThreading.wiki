@@ -29,3 +29,5 @@ Esempio
             // qualcuno al tavolo ha smesso di usare le forchette e il filosofo esce dall'attesa    
     }
 
+# Il metodo notify()
+Il metodo notify() risveglia un thread precedentemente sospeso con il metodo wait() per consentirgli di proseguire con la sua esecuzione.
