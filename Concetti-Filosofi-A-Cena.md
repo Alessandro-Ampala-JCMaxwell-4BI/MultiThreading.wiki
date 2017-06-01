@@ -34,7 +34,7 @@ Il metodo notify() risveglia un thread precedentemente sospeso con il metodo wai
 Purtroppo non è possibile scegliere quale thread risvegliare poichè questa scelta avviene casualmente in modo automatico.
 Questo metodo deve essere invocato all'interno di un metodo o blocco sincronizzato.
 
-Implementazione nell'esercizio:
+Esempio:
 
     public synchronized void RisvegliaThread()
     {
